@@ -2,13 +2,13 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/diego-cordova-cifuentes/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" width="125" />
+    <img src="imgs/badges/linkedin.svg" width="125" />
   </a>
   <a href="https://www.kaggle.com/cord09" target="_blank">
-    <img src="https://img.shields.io/badge/Kaggle-000000?style=for-the-badge&logo=kaggle&logoColor=white" width="130" />
+    <img src="imgs/badges/kaggle.svg" width="130" />
   </a>
   <a href="https://devpost.com/cord0990" target="_blank">
-    <img src="https://img.shields.io/badge/Devpost-000000?style=for-the-badge&logo=devpost&logoColor=white" width="145" />
+    <img src="imgs/badges/devpost.svg" width="145" />
   </a>
 </p>
 
@@ -31,6 +31,7 @@
 <p>
   <img src="imgs/bullet1.svg" width="15"/>  <em><b>Estudiante de Ingeniería en Informática - PUCV</b></em> <br/>
   <img src="imgs/bullet1.svg" width="15"/>  <em><b>Ayudante de Modelamiento de Software - PUCV</b></em> <br/>
+  <img src="imgs/bullet3.svg" width="15"/>  <em><b>3er lugar en Talento Innovador PUCV 2026</b></em> <br/>
   <img src="imgs/bullet2.svg" width="15"/>  <em><b>Aprendiendo desarrollo de apps y webs (frontend, backend y APIs)</b></em> <br/>
   <img src="imgs/bullet3.svg" width="15"/>  <em><b>Construyendo proyectos web reales</b></em> <br/>
   <img src="imgs/bullet4.svg" width="15"/>  <em><b>Interesado en ciberseguridad e Inteligencia Artificial</b></em> <br/>
@@ -42,26 +43,26 @@
 <hr/>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=openjdk&logoColor=white" width="89" />
-  <img src="https://img.shields.io/badge/C-000000?style=for-the-badge&logo=c&logoColor=white" width="60" />
-  <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white" width="112" />
-  <img src="https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=white" width="145" />
-  <img src="https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=white" width="102" />
-  <img src="https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=white" width="99" />
-  <img src="https://img.shields.io/badge/Vite-000000?style=for-the-badge&logo=vite&logoColor=white" width="86" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-000000?style=for-the-badge&logo=tailwindcss&logoColor=white" width="164" />
-  <img src="https://img.shields.io/badge/PostgreSQL-000000?style=for-the-badge&logo=postgresql&logoColor=white" width="150" />
-  <img src="https://img.shields.io/badge/MySQL-000000?style=for-the-badge&logo=mysql&logoColor=white" width="102" />
-  <img src="https://img.shields.io/badge/Supabase-000000?style=for-the-badge&logo=supabase&logoColor=white" width="130" />
-  <img src="https://img.shields.io/badge/Pandas-000000?style=for-the-badge&logo=pandas&logoColor=white" width="112" />
-  <img src="https://img.shields.io/badge/NumPy-000000?style=for-the-badge&logo=numpy&logoColor=white" width="104" />
-  <img src="https://img.shields.io/badge/Jupyter-000000?style=for-the-badge&logo=jupyter&logoColor=white" width="117" />
-  <img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=white" width="78" />
-  <img src="https://img.shields.io/badge/Cloudflare-000000?style=for-the-badge&logo=cloudflare&logoColor=white" width="149" />
-  <img src="https://img.shields.io/badge/Netlify-000000?style=for-the-badge&logo=netlify&logoColor=white" width="115" />
-  <img src="https://img.shields.io/badge/Figma-000000?style=for-the-badge&logo=figma&logoColor=white" width="100" />
-  <img src="https://img.shields.io/badge/draw.io-000000?style=for-the-badge&logo=diagramsdotnet&logoColor=white" width="121" />
-  <img src="https://img.shields.io/badge/UML-000000?style=for-the-badge&logo=uml&logoColor=white" width="71" />
+  <img src="imgs/badges/java.svg" width="89" />
+  <img src="imgs/badges/c.svg" width="60" />
+  <img src="imgs/badges/python.svg" width="112" />
+  <img src="imgs/badges/typescript.svg" width="145" />
+  <img src="imgs/badges/html5.svg" width="102" />
+  <img src="imgs/badges/react.svg" width="99" />
+  <img src="imgs/badges/vite.svg" width="86" />
+  <img src="imgs/badges/tailwind-css.svg" width="164" />
+  <img src="imgs/badges/postgresql.svg" width="150" />
+  <img src="imgs/badges/mysql.svg" width="102" />
+  <img src="imgs/badges/supabase.svg" width="130" />
+  <img src="imgs/badges/pandas.svg" width="112" />
+  <img src="imgs/badges/numpy.svg" width="104" />
+  <img src="imgs/badges/jupyter.svg" width="117" />
+  <img src="imgs/badges/git.svg" width="78" />
+  <img src="imgs/badges/cloudflare.svg" width="149" />
+  <img src="imgs/badges/netlify.svg" width="115" />
+  <img src="imgs/badges/figma.svg" width="100" />
+  <img src="imgs/badges/draw-io.svg" width="121" />
+  <img src="imgs/badges/uml.svg" width="81" />
 </p>
 
 <br/>
@@ -96,16 +97,16 @@
       <br/>
       <sub>Catálogo de tortas para un negocio real con panel de administración, autenticación y gestión de fotos.</sub>
       <br/><br/>
-      <img src="https://img.shields.io/badge/React-000000?style=flat-square&logo=react&logoColor=white" />
-      <img src="https://img.shields.io/badge/Vite-000000?style=flat-square&logo=vite&logoColor=white" />
-      <img src="https://img.shields.io/badge/Tailwind_CSS-000000?style=flat-square&logo=tailwindcss&logoColor=white" />
-      <img src="https://img.shields.io/badge/Supabase-000000?style=flat-square&logo=supabase&logoColor=white" />
-      <img src="https://img.shields.io/badge/PostgreSQL-000000?style=flat-square&logo=postgresql&logoColor=white" />
-      <img src="https://img.shields.io/badge/Cloudflare_Workers-000000?style=flat-square&logo=cloudflare&logoColor=white" />
-      <img src="https://img.shields.io/badge/Cloudflare_R2-000000?style=flat-square&logo=cloudflare&logoColor=white" />
+      <img src="imgs/badges/react-sm.svg" />
+      <img src="imgs/badges/vite-sm.svg" />
+      <img src="imgs/badges/tailwind-css-sm.svg" />
+      <img src="imgs/badges/supabase-sm.svg" />
+      <img src="imgs/badges/postgresql-sm.svg" />
+      <img src="imgs/badges/cloudflare-workers-sm.svg" />
+      <img src="imgs/badges/cloudflare-r2-sm.svg" />
       <br/><br/>
       <a href="https://dulcefrutilla.cl" target="_blank">
-        <img src="https://img.shields.io/badge/🔗-dulcefrutilla.cl-white?style=for-the-badge&labelColor=000000" />
+        <img src="imgs/badges/link-dulcefrutilla-cl.svg" />
       </a>
       <br/><br/>
       <sub><i>Click the image to open the live site</i></sub>
@@ -119,15 +120,15 @@
       <br/>
       <sub>Editor web para convertir imágenes y texto en arte ASCII, con control de caracteres, colores y contraste en tiempo real.</sub>
       <br/><br/>
-      <img src="https://img.shields.io/badge/TypeScript-000000?style=flat-square&logo=typescript&logoColor=white" />
-      <img src="https://img.shields.io/badge/React-000000?style=flat-square&logo=react&logoColor=white" />
-      <img src="https://img.shields.io/badge/Vite-000000?style=flat-square&logo=vite&logoColor=white" />
-      <img src="https://img.shields.io/badge/Figlet-000000?style=flat-square" />
-      <img src="https://img.shields.io/badge/Web_Workers-000000?style=flat-square" />
-      <img src="https://img.shields.io/badge/Netlify-000000?style=flat-square&logo=netlify&logoColor=white" />
+      <img src="imgs/badges/typescript-sm.svg" />
+      <img src="imgs/badges/react-sm.svg" />
+      <img src="imgs/badges/vite-sm.svg" />
+      <img src="imgs/badges/figlet-sm.svg" />
+      <img src="imgs/badges/web-workers-sm.svg" />
+      <img src="imgs/badges/netlify-sm.svg" />
       <br/><br/>
       <a href="https://asciiart-studio.netlify.app" target="_blank">
-        <img src="https://img.shields.io/badge/🔗-asciiart--studio.netlify.app-white?style=for-the-badge&labelColor=000000" />
+        <img src="imgs/badges/link-asciiart-studio-netlify-app.svg" />
       </a>
       <br/><br/>
       <sub><i>Click the image to open the live site</i></sub>
@@ -143,15 +144,15 @@
       <br/>
       <sub>Ejercicios interactivos para cazar errores en diagramas UML propios, con la explicación de cada uno. Desarrollada como apoyo a la ayudantía de Modelamiento de Software 2026, PUCV.</sub>
       <br/><br/>
-      <img src="https://img.shields.io/badge/React-000000?style=flat-square&logo=react&logoColor=white" />
-      <img src="https://img.shields.io/badge/TypeScript-000000?style=flat-square&logo=typescript&logoColor=white" />
-      <img src="https://img.shields.io/badge/Vite-000000?style=flat-square&logo=vite&logoColor=white" />
-      <img src="https://img.shields.io/badge/Tailwind_CSS-000000?style=flat-square&logo=tailwindcss&logoColor=white" />
-      <img src="https://img.shields.io/badge/SVG-000000?style=flat-square&logo=svg&logoColor=white" />
-      <img src="https://img.shields.io/badge/Cloudflare_Workers-000000?style=flat-square&logo=cloudflareworkers&logoColor=white" />
+      <img src="imgs/badges/react-sm.svg" />
+      <img src="imgs/badges/typescript-sm.svg" />
+      <img src="imgs/badges/vite-sm.svg" />
+      <img src="imgs/badges/tailwind-css-sm.svg" />
+      <img src="imgs/badges/svg-sm.svg" />
+      <img src="imgs/badges/cloudflare-workers-sm-cloudflareworkers.svg" />
       <br/><br/>
       <a href="https://uml-detective.diego-cordova-c.workers.dev" target="_blank">
-        <img src="https://img.shields.io/badge/🔗-uml--detective.diego--cordova--c.workers.dev-white?style=for-the-badge&labelColor=000000" />
+        <img src="imgs/badges/link-uml-detective-diego-cordova-c-workers-dev.svg" />
       </a>
       <br/><br/>
       <sub><i>Click the image to open the live site</i></sub>
@@ -165,15 +166,15 @@
       <br/>
       <sub>Tablero de ofertas de práctica para estudiantes en Chile, con filtros, fichas y seguimiento de postulaciones. Se alimenta de un Google Sheet y se actualiza solo cada día.</sub>
       <br/><br/>
-      <img src="https://img.shields.io/badge/Astro-000000?style=flat-square&logo=astro&logoColor=white" />
-      <img src="https://img.shields.io/badge/TypeScript-000000?style=flat-square&logo=typescript&logoColor=white" />
-      <img src="https://img.shields.io/badge/Tailwind_CSS-000000?style=flat-square&logo=tailwindcss&logoColor=white" />
-      <img src="https://img.shields.io/badge/Zod-000000?style=flat-square&logo=zod&logoColor=white" />
-      <img src="https://img.shields.io/badge/Google_Sheets-000000?style=flat-square&logo=googlesheets&logoColor=white" />
-      <img src="https://img.shields.io/badge/Cloudflare_Pages-000000?style=flat-square&logo=cloudflarepages&logoColor=white" />
+      <img src="imgs/badges/astro-sm.svg" />
+      <img src="imgs/badges/typescript-sm.svg" />
+      <img src="imgs/badges/tailwind-css-sm.svg" />
+      <img src="imgs/badges/zod-sm.svg" />
+      <img src="imgs/badges/google-sheets-sm.svg" />
+      <img src="imgs/badges/cloudflare-pages-sm.svg" />
       <br/><br/>
       <a href="https://sin-pituto.pages.dev" target="_blank">
-        <img src="https://img.shields.io/badge/🔗-sin--pituto.pages.dev-white?style=for-the-badge&labelColor=000000" />
+        <img src="imgs/badges/link-sin-pituto-pages-dev.svg" />
       </a>
       <br/><br/>
       <sub><i>Click the image to open the live site</i></sub>
