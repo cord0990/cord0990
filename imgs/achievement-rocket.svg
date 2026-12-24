@@ -1,0 +1,27 @@
+<svg width="200" height="160" viewBox="0 0 200 160" xmlns="http://www.w3.org/2000/svg" role="img">
+<title>Cohete en binario</title>
+<style>
+text{font:11px Consolas,Menlo,'Courier New',monospace;fill:#e6edf3}
+@media (prefers-reduced-motion:no-preference){
+.r{animation:in .25s both}
+.f{animation:blink 2s infinite}
+.f1{animation-duration:2.6s}.f2{animation-duration:3.1s}.f3{animation-duration:1.7s}
+}
+@keyframes in{from{opacity:0}to{opacity:1}}
+@keyframes blink{50%{opacity:.25}}
+</style>
+<rect width="200" height="160" rx="8" fill="#000"/>
+<g class="r" style="animation-delay:0.20s"><text x="93 100" y="24">11</text></g>
+<g class="r" style="animation-delay:0.29s"><text x="86 93 100" y="34">111</text><text class="f f0" x="107" y="34">1</text></g>
+<g class="r" style="animation-delay:0.38s"><text x="86 93 100 107 114" y="44">10110</text><text class="f f0" x="79" y="44">1</text></g>
+<g class="r" style="animation-delay:0.47s"><text x="79 86 107 114" y="54">1001</text></g>
+<g class="r" style="animation-delay:0.56s"><text x="79 86 107 114" y="64">1111</text></g>
+<g class="r" style="animation-delay:0.65s"><text x="79 86 100 107 114" y="74">11110</text><text class="f f2" x="93" y="74">0</text></g>
+<g class="r" style="animation-delay:0.74s"><text x="79 86 93 100 107" y="84">10110</text><text class="f f1" x="114" y="84">1</text></g>
+<g class="r" style="animation-delay:0.83s"><text x="65 72 79 93 100 107 114 121 128" y="94">111111111</text><text class="f f1" x="86" y="94">1</text></g>
+<g class="r" style="animation-delay:0.92s"><text x="65 72 79 86 93 100 114 121 128 135" y="104">1011010110</text><text class="f f1" x="58" y="104">1</text><text class="f f0" x="107" y="104">1</text></g>
+<g class="r" style="animation-delay:1.01s"><text x="58 65 86 93 100 107 114 135" y="114">10011011</text><text class="f f0" x="79" y="114">1</text><text class="f f3" x="128" y="114">0</text></g>
+<g class="r" style="animation-delay:1.10s"><text x="86 93 107" y="124">111</text><text class="f f3" x="100" y="124">1</text></g>
+<g class="r" style="animation-delay:1.19s"><text x="93 100" y="134">01</text></g>
+<g class="r" style="animation-delay:1.28s"><text x="86 107" y="144">00</text></g>
+</svg>

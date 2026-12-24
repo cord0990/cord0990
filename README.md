@@ -30,14 +30,43 @@
 
 <p>
   <img src="imgs/bullet1.svg" width="15"/>  <em><b>Estudiante de Ingeniería en Informática - PUCV</b></em> <br/>
-  <img src="imgs/bullet1.svg" width="15"/>  <em><b>Ayudante de Modelamiento de Software - PUCV</b></em> <br/>
-  <img src="imgs/bullet3.svg" width="15"/>  <em><b>3er lugar en Talento Innovador PUCV 2026</b></em> <br/>
   <img src="imgs/bullet2.svg" width="15"/>  <em><b>Aprendiendo desarrollo de apps y webs (frontend, backend y APIs)</b></em> <br/>
   <img src="imgs/bullet3.svg" width="15"/>  <em><b>Construyendo proyectos web reales</b></em> <br/>
   <img src="imgs/bullet4.svg" width="15"/>  <em><b>Interesado en ciberseguridad e Inteligencia Artificial</b></em> <br/>
 </p>
 
 <br clear="both"/>
+
+<h2 align="center"><img src="imgs/title5.svg" width="24"/> <em>Achievements</em></h2>
+<hr/>
+
+<table align="center" width="100%">
+  <tr>
+    <td width="33%" align="center">
+      <img src="imgs/achievement-trophy.svg" width="100%" alt="Trofeo en binario"/>
+      <br/>
+      <b>3er lugar</b>
+      <br/>
+      <sub>Talento Innovador<br/>PUCV 2026</sub>
+    </td>
+    <td width="33%" align="center">
+      <img src="imgs/achievement-rocket.svg" width="100%" alt="Cohete en binario"/>
+      <br/>
+      <b>Semifinalista</b>
+      <br/>
+      <sub>Lift Me Up 12<br/>The Lift PUCV</sub>
+    </td>
+    <td width="33%" align="center">
+      <img src="imgs/achievement-uml.svg" width="100%" alt="Diagrama UML en binario"/>
+      <br/>
+      <b>Ayudante</b>
+      <br/>
+      <sub>Modelamiento de Software<br/>PUCV</sub>
+    </td>
+  </tr>
+</table>
+
+<br/>
 
 <h2 align="center"><img src="imgs/title2.svg" width="24"/> <em>Technologies</em></h2>
 <hr/>
