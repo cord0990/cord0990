@@ -17,8 +17,6 @@
 <h2 align="center"><img src="imgs/title1.svg" width="24"/> <em>About me</em></h2>
 <hr/>
 
-<img src="terminal.svg" width="260" align="right" style="margin-left: 20px;"/>
-
 <p>
   ¡Hola! Soy <em><b>Diego</b></em>, estudiante de Ingeniería en Informática.
   Me gusta aprender tecnologías nuevas y resolver problemas programando.
@@ -26,7 +24,9 @@
   backend y APIs, y curioseando ciberseguridad e Inteligencia Artificial.
 </p>
 
-<br/>
+<p align="center">
+  <img src="terminal-animated.svg" width="620" alt="Terminal animada con mis estudios, intereses y proyectos"/>
+</p>
 
 <p>
   <img src="imgs/bullet1.svg" width="15"/>  <em><b>Estudiante de Ingeniería en Informática - PUCV</b></em> <br/>
